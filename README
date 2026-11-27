@@ -1,8 +1,8 @@
 Repository with the code to reproduce the figures in the following paper:
 
-Emergence of activation or repression in transcriptional control under a fixed molecular context. 
-Martinez-Corral R, Friedrich D, Frömel R, Velten L, Gunawardena J, DePace A H. 
-Proceedings of the National Academy of Sciences of the United States of America. 2025 
+Martinez-Corral, R. et al. [Emergence of activation or repression in transcriptional control under a fixed molecular context.](https://www.pnas.org/doi/10.1073/pnas.2413715122) Proc. Natl. Acad. Sci. U. S. A. 122, e2413715122 (2025).
+  
+
 
 Dependencies:
 - Eigen (tested with 3.3.7 or 3.40).
